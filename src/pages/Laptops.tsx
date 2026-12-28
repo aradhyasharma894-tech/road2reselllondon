@@ -53,8 +53,8 @@ const Laptops = () => {
   return (
     <>
       <Helmet>
-        <title>Sell Laptops & Gaming Laptops in Toronto & GTA | Road2Resell</title>
-        <meta name="description" content="Sell your used laptop or gaming laptop for cash in Toronto and the GTA. Get a free quote, free doorstep pickup throughout the GTA and cash paid on the spot at collection." />
+        <title>Sell Laptops & Gaming Laptops in London, Ontario | Road2Resell</title>
+        <meta name="description" content="Sell your used laptop or gaming laptop for cash in London, Ontario. Get a free quote, free doorstep pickup throughout the London area and cash paid on the spot at collection." />
         <link rel="canonical" href="https://road2resell.ca/laptops" />
         <meta property="og:title" content="Sell Laptops & Gaming Laptops for Cash | Road2Resell" />
         <meta property="og:description" content="A simple way to sell your laptop or gaming laptop. Get a free quote from Road2Resell." />
@@ -94,7 +94,7 @@ const Laptops = () => {
 <section className="rr-laptop-hero relative overflow-hidden">
           <div className="rr-hero-copy">
             <div className="rr-eyebrow"><span /> THE NEXT CHAPTER STARTS HERE</div>
-            <h1>Sell laptops & gaming laptops in<br /><em>Toronto & GTA.</em></h1>
+            <h1>Sell laptops & gaming laptops in<br /><em>London, Ontario.</em></h1>
             <p>Make room for what’s next. Sell your Windows laptop or gaming laptop with a straightforward quote and convenient collection.</p>
             <div className="rr-hero-actions">
               <button className="rr-button rr-button-dark" onClick={goToQuote}>Get your quote <ArrowRight size={17} /></button>
@@ -130,7 +130,7 @@ const Laptops = () => {
               {isOpen ? "Close display" : "Open display"} <span>↗</span>
             </button>
           </div>
-          <div className="rr-hero-bottom"><span>ROAD2RESELL / LAPTOPS</span><span>TORONTO · GTA</span></div>
+          <div className="rr-hero-bottom"><span>ROAD2RESELL / LAPTOPS</span><span>London, Ontario · London area</span></div>
         </section>
 
 
@@ -169,7 +169,7 @@ const Laptops = () => {
           <div className="rr-value-grid">
             <article><span>01</span><Laptop size={25} /><h3>Tell us what you have</h3><p>Choose the closest model and share its specifications, condition and a few clear photos.</p></article>
             <article><span>02</span><Wallet size={25} /><h3>Get a considered offer</h3><p>Our team reviews the information and gets back to you with the next steps.</p></article>
-            <article><span>03</span><Truck size={25} /><h3>Arrange collection</h3><p>Agree on the details and arrange a convenient handover throughout the GTA.</p></article>
+            <article><span>03</span><Truck size={25} /><h3>Arrange collection</h3><p>Agree on the details and arrange a convenient handover throughout the London area.</p></article>
             <article><span>04</span><ShieldCheck size={25} /><h3>Complete the handover</h3><p>After inspection, payment is completed using the method agreed with our team.</p></article>
           </div>
         </section>
@@ -186,7 +186,7 @@ const Laptops = () => {
 
         
 
-        <LocalSEOSection device="laptops" intro={"Request a quote for a used MacBook, Windows laptop or other portable computer in Toronto and the GTA. Configuration, age, battery condition and functionality help the team assess a laptop."} whatWeReview={["Brand, model and processor", "RAM, storage and screen size", "Battery, keyboard, trackpad and ports", "Cosmetic condition, repairs and faults"]} faqs={[["Can I sell a MacBook with battery wear?", "Yes, disclose the battery condition and any service warnings. Battery health can affect the assessment."], ["Do you accept Windows laptops?", "Submit the brand, model, processor, memory, storage and condition for review."], ["Should I erase my laptop?", "Back up your files, sign out of accounts and securely erase personal data before handover."], ["Can I include a charger?", "List the charger and any accessories included with the laptop."]]} />
+        <LocalSEOSection device="laptops" intro={"Request a quote for a used MacBook, Windows laptop or other portable computer in London, Ontario. Configuration, age, battery condition and functionality help the team assess a laptop."} whatWeReview={["Brand, model and processor", "RAM, storage and screen size", "Battery, keyboard, trackpad and ports", "Cosmetic condition, repairs and faults"]} faqs={[["Can I sell a MacBook with battery wear?", "Yes, disclose the battery condition and any service warnings. Battery health can affect the assessment."], ["Do you accept Windows laptops?", "Submit the brand, model, processor, memory, storage and condition for review."], ["Should I erase my laptop?", "Back up your files, sign out of accounts and securely erase personal data before handover."], ["Can I include a charger?", "List the charger and any accessories included with the laptop."]]} />
       <Footer />
       </div>
 

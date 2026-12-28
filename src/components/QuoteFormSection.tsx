@@ -105,11 +105,11 @@ export const QuoteFormSection = ({
           </h2>
 
           <p className="text-lg text-muted-foreground">
-            Tell us what you want to sell. We provide free doorstep pickup throughout the GTA and pay cash on the spot.
+            Tell us what you want to sell. We provide free doorstep pickup throughout the London area and pay cash on the spot.
           </p>
 
           <p className="text-sm text-gray-500 mt-3">
-            Free quote. Free GTA pickup. Cash paid on the spot.
+            Free quote. Free London area pickup. Cash paid on the spot.
           </p>
         </div>
 
@@ -143,7 +143,7 @@ export const QuoteFormSection = ({
             </h3>
 
             <p className="text-green-700">
-              Thank you! Our team has received your request and will contact you to arrange your free GTA doorstep pickup and cash payment.
+              Thank you! Our team has received your request and will contact you to arrange your free London area doorstep pickup and cash payment.
             </p>
 
             <p className="text-sm text-gray-600 mt-3">

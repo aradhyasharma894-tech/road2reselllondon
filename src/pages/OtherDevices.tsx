@@ -16,17 +16,17 @@ const OtherDevices = () => {
     <>
       <Helmet>
         <title>
-          Sell Speakers & Electronics in Toronto & GTA | Road2Resell
+          Sell Speakers & Electronics in London, Ontario | Road2Resell
         </title>
 
         <meta
           name="description"
-          content="Sell used speakers, microphones and electronics for cash in Toronto and the GTA. Get a free quote, free doorstep pickup throughout the GTA and cash paid on the spot at collection."
+          content="Sell used speakers, microphones and electronics for cash in London, Ontario. Get a free quote, free doorstep pickup throughout the London area and cash paid on the spot at collection."
         />
 
         <meta
           name="keywords"
-          content="sell speakers Toronto, sell microphones Toronto, sell used electronics GTA, electronics quote Toronto"
+          content="sell speakers London, Ontario, sell microphones London, Ontario, sell used electronics London area, electronics quote London, Ontario"
         />
 
         <link
@@ -36,12 +36,12 @@ const OtherDevices = () => {
 
         <meta
           property="og:title"
-          content="Sell Speakers & Electronics in Toronto & GTA | Road2Resell"
+          content="Sell Speakers & Electronics in London, Ontario | Road2Resell"
         />
 
         <meta
           property="og:description"
-          content="Request a quote for speakers, microphones and used electronics throughout Toronto and the GTA."
+          content="Request a quote for speakers, microphones and used electronics throughout London, Ontario."
         />
 
         <meta property="og:type" content="website" />
@@ -66,7 +66,7 @@ const OtherDevices = () => {
                 <img
                   src="/images/spk.jpg"
                   loading="lazy"
-                  alt="Sell speakers Toronto"
+                  alt="Sell speakers London, Ontario"
                   className="rounded mb-4 w-full h-40 object-cover"
                 />
 
@@ -75,7 +75,7 @@ const OtherDevices = () => {
                 </h3>
 
                 <p className="text-gray-600 text-sm">
-                  Request a quote for speakers and audio systems in Toronto and the GTA.
+                  Request a quote for speakers and audio systems in London, Ontario.
                 </p>
               </div>
 
@@ -83,7 +83,7 @@ const OtherDevices = () => {
                 <img
                   src="/images/rode.jpg"
                   loading="lazy"
-                  alt="Sell microphones Toronto"
+                  alt="Sell microphones London, Ontario"
                   className="rounded mb-4 w-full h-40 object-cover"
                 />
 
@@ -100,7 +100,7 @@ const OtherDevices = () => {
                 <img
                   src="/images/elec.jpg"
                   loading="lazy"
-                  alt="Sell electronics Toronto"
+                  alt="Sell electronics London, Ontario"
                   className="rounded mb-4 w-full h-40 object-cover"
                 />
 
@@ -127,16 +127,16 @@ const OtherDevices = () => {
           <div>
             <h1 className="text-6xl font-black leading-tight text-black">
               Sell Speakers & Electronics in <br />
-              <span className="text-green-600">Toronto &</span> in the <span className="text-green-600">GTA</span>
+              <span className="text-green-600">London, Ontario &</span> in the <span className="text-green-600">London area</span>
             </h1>
 
             <p className="mt-6 text-gray-600 text-lg">
-              Request a quote for used electronics in Toronto and the GTA. We review
+              Request a quote for used electronics in London, Ontario. We review
               {" "}
               <strong>
                 speakers, microphones, audio equipment and electronics
               </strong>{" "}
-              with free doorstep pickup throughout the GTA and cash paid on the spot at collection.
+              with free doorstep pickup throughout the London area and cash paid on the spot at collection.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-4">
@@ -159,7 +159,7 @@ const OtherDevices = () => {
           <img
             src="/images/elec2.jpg"
             loading="lazy"
-            alt="Sell electronics for cash in Toronto GTA"
+            alt="Sell electronics for cash in London, Ontario"
             className="rounded-xl w-full object-cover"
           />
         </section>
@@ -188,7 +188,7 @@ const OtherDevices = () => {
           <img
             src="/images/pel.jpg"
             loading="lazy"
-            alt="Sell electronics in Toronto GTA"
+            alt="Sell electronics in London, Ontario"
             className="rounded-xl w-full object-cover"
           />
         </section>
@@ -211,7 +211,7 @@ const OtherDevices = () => {
                 desc: "Receive a competitive cash offer within minutes.",
               },
               {
-                title: "Free GTA Pickup",
+                title: "Free London area Pickup",
                 desc: "Pickup availability depends on the location and is confirmed with the quote.",
               },
               {
@@ -241,17 +241,8 @@ const OtherDevices = () => {
 
           <div className="text-gray-800 space-y-2 font-medium">
             {[
-              "Toronto",
-              "Brampton",
-              "North York",
-              "Scarborough",
-              "Etobicoke",
-              "Mississauga",
-              "Vaughan",
-              "Markham",
-              "Richmond Hill",
-              "Pickering",
-            ].map((city, i) => (
+              "London, Ontario",
+                                                                                                                                          ].map((city, i) => (
               <p key={i}>Sell Electronics for Cash in {city}</p>
             ))}
           </div>
@@ -312,14 +303,14 @@ const OtherDevices = () => {
         <section className="bg-gray-100 py-20">
           <div className="max-w-4xl mx-auto px-6">
             <h2 className="text-4xl font-black text-center mb-12">
-              Electronics FAQs in Toronto &{" "}
-              <span className="text-green-600">GTA</span>
+              Electronics FAQs in London, Ontario &{" "}
+              <span className="text-green-600">London area</span>
             </h2>
 
             {[
               {
-                q: "Where can I sell speakers for cash in Toronto?",
-                a: "Road2Resell reviews quote requests for speakers and electronics in throughout Toronto and the GTA.",
+                q: "Where can I sell speakers for cash in London, Ontario?",
+                a: "Road2Resell reviews quote requests for speakers and electronics in throughout London, Ontario.",
               },
               {
                 q: "Do you buy microphones and audio gear?",
@@ -331,7 +322,7 @@ const OtherDevices = () => {
               },
               {
                 q: "Do I need to visit a store?",
-                a: "No. We come directly to your location anywhere in Toronto GTA.",
+                a: "No. We come directly to your location anywhere in London, Ontario.",
               },
             ].map((item, i) => (
               <div

@@ -40,8 +40,8 @@ const GamingConsoles = () => {
   return (
     <>
       <Helmet>
-        <title>Sell PS5, Xbox & Nintendo Consoles in Toronto & GTA | Road2Resell</title>
-        <meta name="description" content="Sell your used PS5, PlayStation, Xbox or Nintendo console for cash in Toronto and the GTA. Get a free quote, free GTA-wide doorstep pickup and cash paid on the spot at collection." />
+        <title>Sell PS5, Xbox & Nintendo Consoles in London, Ontario | Road2Resell</title>
+        <meta name="description" content="Sell your used PS5, PlayStation, Xbox or Nintendo console for cash in London, Ontario. Get a free quote, free London area-wide doorstep pickup and cash paid on the spot at collection." />
         <link rel="canonical" href="https://road2resell.ca/gaming-consoles" />
         <meta property="og:title" content="Sell Gaming Consoles | Road2Resell" />
         <meta property="og:description" content="Choose your console, share its condition and request a free quote." />
@@ -78,8 +78,8 @@ const GamingConsoles = () => {
           <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-6 py-16 md:grid-cols-[1.05fr_.95fr] md:py-24">
             <div>
               <p className="mb-5 inline-flex rounded-full border border-white/20 bg-white/5 px-4 py-2 text-xs font-semibold uppercase tracking-[.18em] text-[#b8e4c7]">Road2Resell · Gaming</p>
-              <h1 className="max-w-2xl text-4xl font-semibold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">Sell gaming consoles in <span className="text-[#9bd4ad]">Toronto & GTA.</span></h1>
-              <p className="mt-6 max-w-xl text-base leading-7 text-white/65 sm:text-lg">Want to sell your PlayStation, Xbox or Nintendo console for cash in Toronto or the GTA? Request a free quote, get free doorstep pickup throughout the GTA and cash paid on the spot when we collect it.</p>
+              <h1 className="max-w-2xl text-4xl font-semibold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">Sell gaming consoles in <span className="text-[#9bd4ad]">London, Ontario.</span></h1>
+              <p className="mt-6 max-w-xl text-base leading-7 text-white/65 sm:text-lg">Want to sell your PlayStation, Xbox or Nintendo console for cash in London, Ontario or the London area? Request a free quote, get free doorstep pickup throughout the London area and cash paid on the spot when we collect it.</p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <button onClick={() => scrollToForm()} className="rounded-full bg-[#a7d9b6] px-7 py-3.5 text-sm font-bold text-[#102017] transition hover:bg-white">Get a free quote <span aria-hidden>↗</span></button>
                 <a href="#systems" className="rounded-full border border-white/25 px-7 py-3.5 text-sm font-semibold text-white transition hover:bg-white/10">Explore systems</a>
@@ -114,7 +114,7 @@ const GamingConsoles = () => {
         
 
         <section className="mx-auto max-w-5xl px-6 py-16"><h2 className="text-2xl font-semibold tracking-tight">Gaming console trade-in FAQs</h2><div className="mt-6 divide-y divide-gray-200">{[{ q: "Do you buy consoles that have cosmetic damage?", a: "You can still submit a request. Describe the damage accurately so the team can review the console." }, { q: "Do I need the original box?", a: "Include the box if you have it, but tell us which accessories are included. The exact bundle can affect the evaluation." }, { q: "Do you buy older PlayStation and Xbox models?", a: "Submit the exact model and condition. The team will confirm whether it can be considered." }, { q: "How is the final offer decided?", a: "The quote is based on the model, condition, functionality and included accessories, and is subject to inspection." }].map((faq) => <details key={faq.q} className="group py-5"><summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold">{faq.q}<span className="text-xl text-[#528568] transition group-open:rotate-45">+</span></summary><p className="mt-3 max-w-3xl text-sm leading-6 text-gray-500">{faq.a}</p></details>)}</div></section>
-        <LocalSEOSection device="gaming consoles" intro={"Request a quote for PlayStation, Xbox and Nintendo consoles in Toronto and the GTA. Tell us the exact generation, edition, storage and what accessories are included."} whatWeReview={["Console model and storage", "Controller and cable condition", "Disc drive, ports and connectivity", "Included games, controllers and accessories"]} faqs={[["Can I sell a console without a controller?", "Submit the console details and list any missing accessories. The team will review the bundle."], ["Do you accept older consoles?", "Submit the exact model and condition for review."], ["Can I include games?", "List physical games and accessories separately in your request."], ["Should I factory reset my console?", "Back up any data you need, remove personal accounts and follow the manufacturer's reset instructions."]]} />
+        <LocalSEOSection device="gaming consoles" intro={"Request a quote for PlayStation, Xbox and Nintendo consoles in London, Ontario. Tell us the exact generation, edition, storage and what accessories are included."} whatWeReview={["Console model and storage", "Controller and cable condition", "Disc drive, ports and connectivity", "Included games, controllers and accessories"]} faqs={[["Can I sell a console without a controller?", "Submit the console details and list any missing accessories. The team will review the bundle."], ["Do you accept older consoles?", "Submit the exact model and condition for review."], ["Can I include games?", "List physical games and accessories separately in your request."], ["Should I factory reset my console?", "Back up any data you need, remove personal accounts and follow the manufacturer's reset instructions."]]} />
       <Footer />
       </div>
     </>

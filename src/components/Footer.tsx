@@ -73,7 +73,7 @@ const Footer = () => {
             </p>
 
             <p>
-              Toronto & Greater Toronto Area – Electronics <br />
+              London, Ontario & London area – Electronics <br />
               <span className="underline">Pickup Available</span>
             </p>
           </div>
@@ -83,7 +83,7 @@ const Footer = () => {
 
         {/* BOTTOM */}
         <div className="text-center mt-10 text-sm text-gray-600">
-          © {new Date().getFullYear()} Road2Resell. All rights reserved. Request quotes for phones, laptops, tablets, camera lenses, AI glasses, VR headsets, speakers, gaming PCs and other used electronics in Toronto and the GTA.
+          © {new Date().getFullYear()} Road2Resell. All rights reserved. Request quotes for phones, laptops, tablets, camera lenses, AI glasses, VR headsets, speakers, gaming PCs and other used electronics in London, Ontario.
         </div>
       </div>
       </footer>

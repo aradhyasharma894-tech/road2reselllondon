@@ -20,7 +20,7 @@ export const WhyChooseUsSection = () => {
     {
       icon: Leaf,
       title: "Eco-Friendly",
-      description: "We give electronics a second life and reduce e-waste in Toronto GTA for a greener planet."
+      description: "We give electronics a second life and reduce e-waste in London, Ontario for a greener planet."
     }
   ];
 
@@ -35,7 +35,7 @@ export const WhyChooseUsSection = () => {
             <span className="text-green-600">Resell</span>?
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Request a quote for phones, laptops, tablets, cameras, gaming devices and other used electronics throughout Toronto and the GTA, with free doorstep pickup and cash paid on the spot.
+            Request a quote for phones, laptops, tablets, cameras, gaming devices and other used electronics throughout London, Ontario, with free doorstep pickup and cash paid on the spot.
           </p>
         </div>
 

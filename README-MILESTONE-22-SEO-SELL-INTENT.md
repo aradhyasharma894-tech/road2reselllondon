@@ -5,8 +5,8 @@
 - Removed “selected” as a marketing qualifier from the public-facing homepage/category copy where it was describing the overall business offer. Internal model-selection state and form controls remain functional.
 - Reworked the homepage order so visitors see the device categories first, followed immediately by the free cash quote form.
 - Strengthened category and model-page search language around phrases such as “sell iPhone for cash”, “sell MacBook for cash”, “sell iPad for cash”, “sell gaming consoles for cash”, “sell cameras for cash”, “sell drones for cash”, “sell smartwatches for cash”, “sell headphones for cash”, “sell camera lenses for cash”, “sell AI glasses for cash”, “sell VR headsets for cash”, “sell speakers for cash” and “sell gaming PC for cash”.
-- Updated dynamic product detail page titles and meta descriptions to use “Sell [device] for Cash in Toronto & GTA”.
-- Repeated the service promises accurately in the relevant copy: free doorstep pickup throughout the GTA and cash paid on the spot at collection.
+- Updated dynamic product detail page titles and meta descriptions to use “Sell [device] for Cash in London, Ontario”.
+- Repeated the service promises accurately in the relevant copy: free doorstep pickup throughout the London area and cash paid on the spot at collection.
 - Preserved the existing Milestone 21 source tree, routes, image assets, quote form component, integrations and styling structure.
 
 ## Notes

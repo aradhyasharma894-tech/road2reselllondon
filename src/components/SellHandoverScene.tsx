@@ -35,7 +35,7 @@ export function SellHandoverScene({ productName, productImage, compact = false }
       <div className="r2r-handover-heading">
         <span className="r2r-handover-kicker">THE ROAD2RESELL HANDOVER</span>
         <h2>Turn tech you don't use<br /><em>into cash in hand.</em></h2>
-        <p>Get a free quote, enjoy free doorstep pickup anywhere across the GTA, and receive cash on the spot when your sale is completed.</p>
+        <p>Get a free quote, enjoy free doorstep pickup anywhere across the London area, and receive cash on the spot when your sale is completed.</p>
       </div>
       <div className="r2r-scene" role="img" aria-label={`Animated illustration of a customer handing over ${resolvedName} and receiving cash from a Road2Resell buyer`}>
         <div className="r2r-scene-glow" />
@@ -55,7 +55,7 @@ export function SellHandoverScene({ productName, productImage, compact = false }
         <ArrowRight className="r2r-step-arrow" size={18}/>
         <div><span>03</span><b>Handover & get paid</b><small>We collect your device at your door and pay cash on the spot.</small></div>
       </div>
-      <div className="r2r-handover-foot"><Handshake size={17}/> Free doorstep pickup throughout the GTA. Cash payment on the spot.</div>
+      <div className="r2r-handover-foot"><Handshake size={17}/> Free doorstep pickup throughout the London area. Cash payment on the spot.</div>
     </section>
   );
 }

@@ -30,11 +30,11 @@ const AcceptedDevices = () => {
       {/* Top Section */}
       <div className="max-w-7xl mx-auto px-6 pt-20 pb-10 text-center">
         <h1 className="text-5xl font-bold text-black mb-4">
-          Sell Electronics in Toronto & GTA
+          Sell Electronics in London, Ontario
         </h1>
 
         <p className="text-gray-600 text-lg max-w-2xl mx-auto">
-          Choose a device category to request a quote for used electronics in Toronto and the Greater Toronto Area. Availability depends on the model and condition.
+          Choose a device category to request a quote for used electronics in London, Ontario and the London area. Availability depends on the model and condition.
         </p>
       </div>
 

@@ -33,9 +33,9 @@ export default function Tablets() {
   const choose = (name: string) => openProductPage("tablets", name);
   return <>
     <Helmet>
-      <title>Sell Tablets for Cash in Toronto & GTA | Road2Resell</title>
-      <meta name="description" content="Sell your used Samsung Galaxy Tab or Surface tablet for cash in Toronto and the GTA. Get a free quote, free doorstep pickup throughout the GTA and cash on the spot at collection." />
-      <meta name="keywords" content="sell Samsung tablet Toronto, sell Surface tablet Toronto, sell Samsung Galaxy Tab GTA, sell Microsoft Surface Toronto" />
+      <title>Sell Tablets for Cash in London, Ontario | Road2Resell</title>
+      <meta name="description" content="Sell your used Samsung Galaxy Tab or Surface tablet for cash in London, Ontario. Get a free quote, free doorstep pickup throughout the London area and cash on the spot at collection." />
+      <meta name="keywords" content="sell Samsung tablet London, Ontario, sell Surface tablet London, Ontario, sell Samsung Galaxy Tab London area, sell Microsoft Surface London, Ontario" />
       <link rel="canonical" href="https://road2resell.ca/tablets" />
       <meta property="og:title" content="Sell tabletss & Tablets | Road2Resell" />
       <meta property="og:description" content="Give your tablet a new chapter. Choose your model and request a quote from Road2Resell." />
@@ -58,7 +58,7 @@ export default function Tablets() {
           <div className="relative mx-auto grid max-w-[1440px] items-center gap-8 px-6 py-16 md:grid-cols-[.95fr_1.05fr] md:px-12 md:py-24">
             <div className="relative z-10 max-w-xl">
               <p className="mb-5 text-xs font-bold uppercase tracking-[.24em] text-[#456c53]">Road2Resell · Tablets</p>
-              <h1 className="text-5xl font-semibold leading-[1.02] tracking-[-.055em] md:text-7xl">Sell tabletss & tablets<br /><span className="text-[#416b4d]">in Toronto & GTA.</span></h1>
+              <h1 className="text-5xl font-semibold leading-[1.02] tracking-[-.055em] md:text-7xl">Sell tabletss & tablets<br /><span className="text-[#416b4d]">in London, Ontario.</span></h1>
               <p className="mt-7 max-w-lg text-base leading-7 text-[#5d665f] md:text-lg">Ready to pass on your Galaxy Tab or Surface? Tell us which model you own, share its condition and request a considered offer—without starting with a store visit.</p>
               <div className="mt-9 flex flex-wrap gap-3">
                 <a href="#tablet-models" className="inline-flex items-center gap-2 rounded-full bg-[#244c34] px-7 py-4 text-sm font-semibold text-white transition hover:bg-[#173a26]">Choose your tablet <ArrowRight size={16}/></a>

@@ -41,7 +41,7 @@ export const HowItWorksSection = () => {
             <span className="text-green-600">Resell</span> Works
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Get cash for your electronics in Toronto GTA in three simple steps.
+            Get cash for your electronics in London, Ontario in three simple steps.
           </p>
         </div>
 

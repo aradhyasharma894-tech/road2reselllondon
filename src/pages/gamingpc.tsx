@@ -18,7 +18,7 @@ const Phones = () => {
           <h1 className="text-6xl font-black leading-tight text-black">
             Sell Laptop, Macbook & Gaming PC <br />
             for <span className="text-green-600"> Competitive Offers</span> in{" "}
-            <span className="text-green-600">Toronto</span>
+            <span className="text-green-600">London, Ontario</span>
           </h1>
 
           <p className="mt-6 text-gray-600 text-lg">
@@ -183,17 +183,8 @@ const Phones = () => {
 
         <div className="text-gray-800 space-y-2 font-medium">
           {[
-            "Toronto",
-            "Brampton",
-            "North York",
-            "Scarborough",
-            "Etobicoke",
-            "Mississauga",
-            "Vaughan",
-            "Markham",
-            "Richmond Hill",
-            "Pickering",
-          ].map((city, i) => (
+            "London, Ontario",
+                                                                                                                      ].map((city, i) => (
             <p key={i}>Sell Laptop for Cash in {city}</p>
           ))}
         </div>
@@ -210,26 +201,26 @@ const Phones = () => {
       <section className="bg-gray-100 py-20">
         <div className="max-w-4xl mx-auto px-6">
           <h2 className="text-4xl font-black text-center mb-12">
-            Laptop & MacBook FAQs in Toronto &{" "}
-            <span className="text-green-600">GTA</span>
+            Laptop & MacBook FAQs in London, Ontario &{" "}
+            <span className="text-green-600">London area</span>
           </h2>
 
           {[
             {
-              q: "Where can I sell my Laptop & MacBook for cash in Toronto?",
-              a: "Road2Resell is the easiest way to sell laptops and MacBooks for cash in Toronto and across the GTA. We offer free doorstep pickup and fast payment for all major brands.",
+              q: "Where can I sell my Laptop & MacBook for cash in London, Ontario?",
+              a: "Road2Resell is the easiest way to sell laptops and MacBooks for cash in London, Ontario and across the London area. We offer free doorstep pickup and fast payment for all major brands.",
             },
             {
               q: "Which is the best place to sell MacBook near me?",
-              a: "Road2Resell is the best place to sell your MacBook in Toronto & the GTA with competitive offers, payment and pickup arrangements confirmed after review.",
+              a: "Road2Resell is the best place to sell your MacBook in London, Ontario & the London area with competitive offers, payment and pickup arrangements confirmed after review.",
             },
             {
               q: "How fast will I get paid?",
               a: "Payment is instant cash once we collect your Laptop or MacBook.",
             },
             {
-              q: "Where can I sell my gaming laptop for cash in Toronto?",
-              a: "Road2Resell is the best place to sell gaming laptops in Toronto and the GTA with competitive offers with pickup availability confirmed after review.",
+              q: "Where can I sell my gaming laptop for cash in London, Ontario?",
+              a: "Road2Resell is the best place to sell gaming laptops in London, Ontario with competitive offers with pickup availability confirmed after review.",
             },
           ].map((item, i) => (
             <div

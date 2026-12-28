@@ -32,12 +32,12 @@ const Drones = () => {
 
   return <>
     <Helmet>
-      <title>Sell DJI Drones in Toronto & GTA | Road2Resell</title>
-      <meta name="description" content="Sell your used DJI drone for cash in Toronto and the GTA. Get a free quote, free doorstep pickup throughout the GTA and cash paid on the spot at collection." />
-      <meta name="keywords" content="sell DJI drone, sell DJI drone for cash, sell DJI drone Toronto, sell DJI drone GTA" />
+      <title>Sell DJI Drones in London, Ontario | Road2Resell</title>
+      <meta name="description" content="Sell your used DJI drone for cash in London, Ontario. Get a free quote, free doorstep pickup throughout the London area and cash paid on the spot at collection." />
+      <meta name="keywords" content="sell DJI drone, sell DJI drone for cash, sell DJI drone London, Ontario, sell DJI drone London area" />
       <link rel="canonical" href="https://road2resell.ca/drones" />
       <meta property="og:title" content="Sell Drones for Cash | Road2Resell" />
-      <meta property="og:description" content="Sell your used DJI drone for cash in Toronto and the GTA." />
+      <meta property="og:description" content="Sell your used DJI drone for cash in London, Ontario." />
       <meta property="og:type" content="website" />
       <meta property="og:url" content="https://road2resell.ca/drones" />
     </Helmet>
@@ -53,7 +53,7 @@ const Drones = () => {
         <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-6 py-16 md:grid-cols-[0.95fr_1.05fr] md:py-24">
           <div className="max-w-xl">
             <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#d7e2d8] bg-white/80 px-4 py-2 text-xs font-bold uppercase tracking-[0.18em] text-[#315d40]"><Wind size={14} /> The drone collection</div>
-            <h1 className="text-5xl font-semibold leading-[1.04] tracking-[-0.055em] sm:text-6xl lg:text-7xl">Sell drones in Toronto<br /><span className="text-[#3f7650]">& the GTA.</span></h1>
+            <h1 className="text-5xl font-semibold leading-[1.04] tracking-[-0.055em] sm:text-6xl lg:text-7xl">Sell drones in London, Ontario<br /><span className="text-[#3f7650]">& the London area.</span></h1>
             <p className="mt-7 max-w-lg text-base leading-7 text-[#66716a] md:text-lg">Turn your drone, controller and flight accessories into value. Choose your model, tell us its condition and request a straightforward quote—without the hassle of listing it yourself.</p>
             <div className="mt-9 flex flex-wrap items-center gap-3"><button onClick={scrollToModels} className="inline-flex items-center gap-3 rounded-full bg-[#183c29] px-7 py-4 text-sm font-semibold text-white transition hover:bg-[#28563a]">Explore drones <ArrowDown size={16} /></button><a href="tel:+19426603737" className="rounded-full border border-[#cbd6cd] bg-white px-7 py-4 text-sm font-semibold text-[#244a31] transition hover:border-[#244a31]">Talk to our team</a></div>
             <div className="mt-10 flex flex-wrap gap-x-7 gap-y-3 text-sm text-[#68736c]"><span className="inline-flex items-center gap-2"><Check size={15} className="text-[#3f7650]" /> Free quote</span><span className="inline-flex items-center gap-2"><Check size={15} className="text-[#3f7650]" /> No obligation</span><span className="inline-flex items-center gap-2"><Check size={15} className="text-[#3f7650]" /> Simple handoff</span></div>
@@ -75,7 +75,7 @@ const Drones = () => {
       
 
       <section className="border-t border-[#edf0ed] py-16"><div className="mx-auto max-w-4xl px-6"><div className="mb-8 text-center"><CircleHelp className="mx-auto text-[#54815f]" size={25}/><h2 className="mt-3 text-3xl font-semibold tracking-tight">A few flight-path FAQs</h2></div><div className="divide-y divide-[#e8ede8]">{[{q:"Do you buy drones that have been used?",a:"Yes. Share the model and an honest description of its condition so our team can review it."},{q:"Can I sell a drone without its original box?",a:"You can still request a quote. Mention which accessories and original items are included."},{q:"Do you accept damaged drones?",a:"Tell us about the damage or fault in your quote request. Acceptance depends on the model and its condition."},{q:"What happens after I submit the form?",a:"The team can review your details and contact you to discuss the next steps and any inspection requirements."}].map((f) => <details key={f.q} className="group py-5"><summary className="flex cursor-pointer list-none items-center justify-between gap-5 font-semibold text-[#29342d]">{f.q}<ChevronRight size={18} className="shrink-0 text-[#54815f] transition group-open:rotate-90"/></summary><p className="mt-3 max-w-3xl text-sm leading-7 text-[#748078]">{f.a}</p></details>)}</div></div></section>
-      <LocalSEOSection device="drones" intro={"Sell a used DJI drone for cash in Toronto and the GTA. Request a free quote and get free doorstep pickup throughout the GTA with cash paid on the spot at collection. Include the exact model, battery count, controller, camera or gimbal condition and any crash history."} whatWeReview={["Drone model and flight condition", "Battery health and number of batteries", "Camera, gimbal and sensors", "Controller, charger and case"]} faqs={[["Can I sell a drone with one battery?", "List the number and condition of all included batteries and accessories."], ["Do you accept drones with crash damage?", "You can submit details, but disclose all damage and flight or gimbal issues."], ["Should I unbind my drone account?", "Follow the manufacturer's transfer and account-unbinding steps before handover."], ["Can I include extra propellers and a case?", "Yes. List all accessories included in the sale."]]} />
+      <LocalSEOSection device="drones" intro={"Sell a used DJI drone for cash in London, Ontario. Request a free quote and get free doorstep pickup throughout the London area with cash paid on the spot at collection. Include the exact model, battery count, controller, camera or gimbal condition and any crash history."} whatWeReview={["Drone model and flight condition", "Battery health and number of batteries", "Camera, gimbal and sensors", "Controller, charger and case"]} faqs={[["Can I sell a drone with one battery?", "List the number and condition of all included batteries and accessories."], ["Do you accept drones with crash damage?", "You can submit details, but disclose all damage and flight or gimbal issues."], ["Should I unbind my drone account?", "Follow the manufacturer's transfer and account-unbinding steps before handover."], ["Can I include extra propellers and a case?", "Yes. List all accessories included in the sale."]]} />
       <Footer />
     </div>
   </>;

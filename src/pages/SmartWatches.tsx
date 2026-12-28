@@ -36,8 +36,8 @@ const SmartWatches = () => {
   return (
     <>
       <Helmet>
-        <title>Sell Apple Watch & Smartwatches in Toronto & GTA | Road2Resell</title>
-        <meta name="description" content="Sell your used Apple Watch, Samsung Galaxy Watch or Garmin smartwatch for cash in Toronto and the GTA. Get a free quote, free doorstep pickup throughout the GTA and cash on the spot at collection." />
+        <title>Sell Apple Watch & Smartwatches in London, Ontario | Road2Resell</title>
+        <meta name="description" content="Sell your used Apple Watch, Samsung Galaxy Watch or Garmin smartwatch for cash in London, Ontario. Get a free quote, free doorstep pickup throughout the London area and cash on the spot at collection." />
         <link rel="canonical" href="https://road2resell.ca/smart-watches" />
         <meta property="og:title" content="Sell Smartwatches | Road2Resell" />
         <meta property="og:description" content="Give your smartwatch a new chapter. Get a free quote from Road2Resell." />
@@ -80,8 +80,8 @@ const SmartWatches = () => {
             <div className="watch-reveal relative z-10">
               <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-[#cdd9cf] bg-white/80 px-4 py-2 text-xs font-semibold uppercase tracking-[.18em] text-[#45614f]"><Sparkles size={14} /> Smart watches, reimagined</div>
               <p className="mb-4 text-sm font-semibold uppercase tracking-[.24em] text-[#58715f]">Road2Resell · Smartwatches</p>
-              <h1 className="max-w-2xl text-5xl font-semibold leading-[1.02] tracking-[-.055em] text-[#14231a] md:text-7xl">Sell smartwatches in <span className="text-[#668b70]">Toronto & GTA.</span></h1>
-              <p className="mt-7 max-w-xl text-lg leading-8 text-[#647168]">Sell your Apple Watch, Samsung Galaxy Watch, Pixel Watch, Fitbit or Garmin for cash. Road2Resell provides free doorstep pickup throughout the GTA and pays cash on the spot when we collect your watch.</p>
+              <h1 className="max-w-2xl text-5xl font-semibold leading-[1.02] tracking-[-.055em] text-[#14231a] md:text-7xl">Sell smartwatches in <span className="text-[#668b70]">London, Ontario.</span></h1>
+              <p className="mt-7 max-w-xl text-lg leading-8 text-[#647168]">Sell your Apple Watch, Samsung Galaxy Watch, Pixel Watch, Fitbit or Garmin for cash. Road2Resell provides free doorstep pickup throughout the London area and pays cash on the spot when we collect your watch.</p>
               <div className="mt-9 flex flex-wrap gap-3">
                 <button onClick={() => document.getElementById("watch-models")?.scrollIntoView({ behavior: "smooth" })} className="inline-flex items-center gap-3 rounded-full bg-[#173d2a] px-7 py-4 text-sm font-semibold text-white transition hover:bg-[#28563b]">Explore models <ArrowDown size={16} /></button>
                 <a href="tel:+19426603737" className="rounded-full border border-[#b9c8bc] bg-white/70 px-7 py-4 text-sm font-semibold text-[#234431] transition hover:bg-white">Talk to our team</a>

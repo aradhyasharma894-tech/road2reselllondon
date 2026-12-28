@@ -20,13 +20,13 @@ const content: Record<
   }
 > = {
   iphone: {
-    title: "Sell iPhone for Cash in Toronto & GTA | Road2Resell",
-    h1: "Sell Your iPhone for Cash in Toronto & GTA",
-    desc: "Sell your used iPhone for cash in Toronto and across the GTA. Get a free quote, free doorstep pickup throughout the GTA and cash paid on the spot at collection.",
+    title: "Sell iPhone for Cash in London, Ontario | Road2Resell",
+    h1: "Sell Your iPhone for Cash in London, Ontario",
+    desc: "Sell your used iPhone for cash in London, Ontario and across the London area. Get a free quote, free doorstep pickup throughout the London area and cash paid on the spot at collection.",
     image: "/images/iphone.jpg",
     keyword: "iPhone",
     intro:
-      "Looking to sell your iPhone for cash in Toronto? Road2Resell buys used Apple iPhones across the GTA. Choose your model, request a free quote, enjoy free doorstep pickup and receive cash on the spot.",
+      "Looking to sell your iPhone for cash in London, Ontario? Road2Resell buys used Apple iPhones across the London area. Choose your model, request a free quote, enjoy free doorstep pickup and receive cash on the spot.",
     models: [
       "iPhone 18 Pro Max",
       "iPhone 18 Pro",
@@ -52,13 +52,13 @@ const content: Record<
   },
 
   macbook: {
-    title: "Sell MacBook for Cash in Toronto & GTA | Road2Resell",
-    h1: "Sell Your MacBook for Cash in Toronto & GTA",
-    desc: "Sell your used MacBook Air or MacBook Pro for cash in Toronto and the GTA. Free doorstep pickup and cash paid on the spot by Road2Resell.",
+    title: "Sell MacBook for Cash in London, Ontario | Road2Resell",
+    h1: "Sell Your MacBook for Cash in London, Ontario",
+    desc: "Sell your used MacBook Air or MacBook Pro for cash in London, Ontario. Free doorstep pickup and cash paid on the spot by Road2Resell.",
     image: "/images/macbook.jpg",
     keyword: "MacBook",
     intro:
-      "Want to sell your MacBook for cash in Toronto? Road2Resell buys used MacBook Air and MacBook Pro models. Request a free quote, get free doorstep pickup throughout the GTA and receive cash on the spot.",
+      "Want to sell your MacBook for cash in London, Ontario? Road2Resell buys used MacBook Air and MacBook Pro models. Request a free quote, get free doorstep pickup throughout the London area and receive cash on the spot.",
     models: [
       "MacBook Neo",
       "MacBook Pro 16-inch (M5 Pro / Max)",
@@ -82,13 +82,13 @@ const content: Record<
   },
 
   ipad: {
-    title: "Sell iPad for Cash in Toronto & GTA | Road2Resell",
-    h1: "Sell Your iPad for Cash in Toronto & GTA",
-    desc: "Sell your used iPad for cash in Toronto and across the GTA. Road2Resell offers free doorstep pickup and cash paid on the spot.",
+    title: "Sell iPad for Cash in London, Ontario | Road2Resell",
+    h1: "Sell Your iPad for Cash in London, Ontario",
+    desc: "Sell your used iPad for cash in London, Ontario and across the London area. Road2Resell offers free doorstep pickup and cash paid on the spot.",
     image: "/images/ipad.jpg",
     keyword: "iPad",
     intro:
-      "Ready to sell your iPad for cash in Toronto? Road2Resell buys used iPad Pro, iPad Air, iPad mini and standard iPad models. Get a free quote, free GTA-wide doorstep pickup and cash on the spot.",
+      "Ready to sell your iPad for cash in London, Ontario? Road2Resell buys used iPad Pro, iPad Air, iPad mini and standard iPad models. Get a free quote, free London area-wide doorstep pickup and cash on the spot.",
     models: [
       "iPad Pro (M4)",
       "iPad Pro (M2 / M1)",
@@ -151,7 +151,7 @@ export default function BrandDeviceLanding({
 
         <meta
           name="keywords"
-          content={`sell ${d.keyword} for cash Toronto, sell used ${d.keyword} Toronto, ${d.keyword} buyer GTA`}
+          content={`sell ${d.keyword} for cash London, Ontario, sell used ${d.keyword} London, Ontario, ${d.keyword} buyer London area`}
         />
 
         <link
@@ -213,7 +213,7 @@ export default function BrandDeviceLanding({
         <section className="mx-auto grid max-w-6xl items-center gap-8 px-5 py-8 md:grid-cols-2">
           <div>
             <p className="text-xs font-bold tracking-[.2em] text-green-700">
-              ROAD2RESELL · TORONTO & GTA
+              ROAD2RESELL · London, Ontario
             </p>
 
             <p className="mt-4 text-base leading-8 text-[#68766c]">
@@ -221,13 +221,13 @@ export default function BrandDeviceLanding({
             </p>
 
             <p className="mt-4 text-sm font-semibold text-green-800">
-              Free doorstep pickup throughout the GTA · Cash paid on the spot
+              Free doorstep pickup throughout the London area · Cash paid on the spot
             </p>
           </div>
 
           <img
             src={d.image}
-            alt={`Sell used ${d.keyword} for cash in Toronto`}
+            alt={`Sell used ${d.keyword} for cash in London, Ontario`}
             className="max-h-[300px] w-full rounded-2xl object-cover"
             loading="lazy"
           />
@@ -236,7 +236,7 @@ export default function BrandDeviceLanding({
         {/* SEO CONTENT */}
         <section className="mx-auto max-w-6xl px-5 pb-12">
           <h2 className="mb-4 text-2xl font-semibold">
-            Sell {d.keyword} for cash in Toronto with Road2Resell
+            Sell {d.keyword} for cash in London, Ontario with Road2Resell
           </h2>
 
           <p className="leading-8 text-[#68766c]">
@@ -266,8 +266,8 @@ export default function BrandDeviceLanding({
               "Describe any damage or faults in your quote request so the team can review the device accurately.",
             ],
             [
-              "Do you provide pickup in Toronto and the GTA?",
-              "Yes. Road2Resell provides free doorstep pickup throughout the GTA.",
+              "Do you provide pickup in London, Ontario?",
+              "Yes. Road2Resell provides free doorstep pickup throughout the London area.",
             ],
             [
               "When do I get paid?",

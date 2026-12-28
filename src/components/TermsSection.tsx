@@ -14,8 +14,8 @@ export const TermsSection = () => {
       title: "Seller Terms & Conditions",
       items: [
         "You must own the device – Only sell items that belong to you. Stolen, lost, or unpaid-financed devices are not accepted.",
-        "Device condition – We buy new or used including iPhones, laptops, tablets, and cameras in Toronto GTA. Items may be refused after inspection.",
-        "Payment – Once we inspect and agree on a price, payment is made on the spot in cash. Get <strong>instant cash for electronics in Toronto</strong>.",
+        "Device condition – We buy new or used including iPhones, laptops, tablets, and cameras in London, Ontario. Items may be refused after inspection.",
+        "Payment – Once we inspect and agree on a price, payment is made on the spot in cash. Get <strong>instant cash for electronics in London, Ontario</strong>.",
         "ID verification – A valid photo ID may be required. Serial numbers/IMEIs are checked to prevent fraud.",
         "No returns – Once payment is made, the device belongs to Road2Resell."
       ]
@@ -32,7 +32,7 @@ export const TermsSection = () => {
             <span className="text-primary">Warranty, Refund & Terms</span>
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            We buy, sell, and trade electronics in Toronto GTA. Our policies ensure a safe, transparent, 
+            We buy, sell, and trade electronics in London, Ontario. Our policies ensure a safe, transparent, 
             and fast experience, whether you're selling iPhones, laptops, tablets, or cameras.
           </p>
         </div>

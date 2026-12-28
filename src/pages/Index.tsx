@@ -27,7 +27,7 @@ const categories = [
 
 const highlights = [
   { icon: Wallet, title: "A fair offer", copy: "Get a free cash quote for the device you want to sell." },
-  { icon: Truck, title: "Doorstep convenience", copy: "We provide free doorstep pickup throughout the GTA." },
+  { icon: Truck, title: "Doorstep convenience", copy: "We provide free doorstep pickup throughout the London area." },
   { icon: ShieldCheck, title: "A straightforward process", copy: "Once the sale is agreed, we pay cash on the spot." },
 ];
 
@@ -72,12 +72,12 @@ const Index = () => {
   return (
     <>
       <Helmet>
-        <title>Sell Electronics for Cash in Toronto & GTA | Road2Resell</title>
-        <meta name="description" content="Sell used electronics for cash in Toronto and the GTA. Get a free quote for your iPhone, MacBook, iPad, camera, gaming PC, console, DJI drone, AirPods Max and more with Road2Resell." />
-        <meta name="keywords" content="sell used electronics Toronto, sell electronics for cash Toronto, sell iPhone Toronto, sell MacBook Toronto, sell iPad Toronto, sell gaming PC GTA, sell camera Toronto, sell AirPods Max Toronto" />
+        <title>Sell Electronics for Cash in London, Ontario | Road2Resell</title>
+        <meta name="description" content="Sell used electronics for cash in London, Ontario. Get a free quote for your iPhone, MacBook, iPad, camera, gaming PC, console, DJI drone, AirPods Max and more with Road2Resell." />
+        <meta name="keywords" content="sell used electronics London, Ontario, sell electronics for cash London, Ontario, sell iPhone London, Ontario, sell MacBook London, Ontario, sell iPad London, Ontario, sell gaming PC London area, sell camera London, Ontario, sell AirPods Max London, Ontario" />
         <link rel="canonical" href="https://road2resell.ca/" />
-        <meta property="og:title" content="Sell Used Electronics for Cash in Toronto & GTA | Road2Resell" />
-        <meta property="og:description" content="We buy used electronics across Toronto and the GTA with free doorstep pickup and cash paid on the spot. Request a no-obligation cash offer for phones, laptops, cameras, gaming gear and more." />
+        <meta property="og:title" content="Sell Used Electronics for Cash in London, Ontario | Road2Resell" />
+        <meta property="og:description" content="We buy used electronics across London, Ontario with free doorstep pickup and cash paid on the spot. Request a no-obligation cash offer for phones, laptops, cameras, gaming gear and more." />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://road2resell.ca/" />
         <script type="application/ld+json">
@@ -88,8 +88,8 @@ const Index = () => {
             image: "https://road2resell.ca/logo2.png",
             url: "https://road2resell.ca",
             telephone: "+1-942-660-3737",
-            areaServed: ["Toronto", "Brampton", "North York", "Scarborough", "Etobicoke", "Mississauga", "Vaughan", "Markham", "Richmond Hill", "Pickering"],
-            description: "Road2Resell buys used electronics in Toronto and throughout the GTA, with free doorstep pickup and cash payment on the spot."
+            areaServed: ["London, Ontario", "Pickering"],
+            description: "Road2Resell buys used electronics in London, Ontario and throughout the London area, with free doorstep pickup and cash payment on the spot."
           })}
         </script>
       </Helmet>
@@ -97,7 +97,7 @@ const Index = () => {
       <div className="rr-site">
         <div className="rr-topline">
           WE BUY USED ELECTRONICS FOR CASH
-          <span>Serving Toronto & the Greater Toronto Area</span>
+          <span>Serving London, Ontario & the London area</span>
         </div>
 
         <header className={`rr-header ${scrolled ? "rr-header-scrolled" : ""}`}>
@@ -133,9 +133,9 @@ const Index = () => {
         <main>
           <section className="rr-hero rr-hero-text-only" id="home">
             <div className="rr-hero-copy">
-              <h1>Sell electronics<br />for cash<br /><em>in Toronto &<br />across the GTA.</em></h1>
+              <h1>Sell electronics<br />for cash<br /><em>in London, Ontario &<br />across the London area.</em></h1>
               <p className="rr-hero-intro">
-                Have an iPhone, MacBook, tablet, camera, gaming console, DJI drone, smartwatch or gaming PC to sell? Road2Resell buys used electronics across Toronto and the GTA. Get a free quote, enjoy free doorstep pickup throughout the GTA, and receive cash on the spot. We do what we say — no store visit, no shipping and no waiting for an e-transfer.
+                Have an iPhone, MacBook, tablet, camera, gaming console, DJI drone, smartwatch or gaming PC to sell? Road2Resell buys used electronics across London, Ontario. Get a free quote, enjoy free doorstep pickup throughout the London area, and receive cash on the spot. We do what we say — no store visit, no shipping and no waiting for an e-transfer.
               </p>
               <div className="rr-hero-actions">
                 <button className="rr-cta rr-cta-large" onClick={() => scrollTo("get-quote")}>
@@ -150,7 +150,7 @@ const Index = () => {
               </div>
               <div className="rr-hero-proof">
                 <div className="rr-proof-check"><Check size={15} /></div>
-                <span>Free quote request</span><i /><span>No obligation</span><i /><span>Free GTA doorstep pickup</span>
+                <span>Free quote request</span><i /><span>No obligation</span><i /><span>Free London area doorstep pickup</span>
               </div>
             </div>
             <div className="rr-home-hero-art">
@@ -169,7 +169,7 @@ const Index = () => {
                 <h2>What used tech<br /><em>are you selling?</em></h2>
               </div>
               <p>
-                We buy used iPhones, Samsung phones, MacBooks, laptops, iPads, cameras, lenses, gaming consoles, gaming PCs, DJI DJI drones, smartwatches, AirPods Max, headphones, VR headsets and speakers. Choose your device and get a free cash quote. We pick up across the GTA and pay cash on the spot.
+                We buy used iPhones, Samsung phones, MacBooks, laptops, iPads, cameras, lenses, gaming consoles, gaming PCs, DJI DJI drones, smartwatches, AirPods Max, headphones, VR headsets and speakers. Choose your device and get a free cash quote. We pick up across the London area and pay cash on the spot.
               </p>
             </div>
             <div className="rr-category-grid">
@@ -196,11 +196,11 @@ const Index = () => {
 
           <section className="rr-early-quote" id="get-quote" aria-label="Get a free cash quote for used electronics">
             <div className="rr-early-quote-copy">
-              <div className="rr-eyebrow">SELL ELECTRONICS FOR CASH IN TORONTO & GTA</div>
+              <div className="rr-eyebrow">SELL ELECTRONICS FOR CASH IN London, Ontario</div>
               <h2>Get your free<br /><em>cash quote.</em></h2>
-              <p>Tell us what you want to sell. We provide free doorstep pickup throughout the GTA and pay cash on the spot.</p>
+              <p>Tell us what you want to sell. We provide free doorstep pickup throughout the London area and pay cash on the spot.</p>
               <div className="rr-early-promise">
-                <span><Check size={15} /> Free GTA-wide pickup</span>
+                <span><Check size={15} /> Free London area-wide pickup</span>
                 <span><Check size={15} /> Cash paid on the spot</span>
               </div>
             </div>
@@ -209,18 +209,18 @@ const Index = () => {
 
           <section className="rr-home-support-copy" aria-label="More about selling electronics with Road2Resell">
             <div className="rr-home-support-main">
-              <div className="rr-eyebrow">SELL USED ELECTRONICS FOR CASH IN TORONTO & GTA</div>
-              <h2>Sell your used electronics.<br /><em>Free GTA pickup. Cash on the spot.</em></h2>
-              <p>Looking to sell electronics for cash in Toronto or the GTA? Road2Resell makes it simple: request your quote, we come to your doorstep anywhere across the GTA, and you get paid in cash on the spot.</p>
+              <div className="rr-eyebrow">SELL USED ELECTRONICS FOR CASH IN London, Ontario</div>
+              <h2>Sell your used electronics.<br /><em>Free London area pickup. Cash on the spot.</em></h2>
+              <p>Looking to sell electronics for cash in London, Ontario or the London area? Road2Resell makes it simple: request your quote, we come to your doorstep anywhere across the London area, and you get paid in cash on the spot.</p>
             </div>
             <div className="rr-home-support-seo">
-              <div className="rr-eyebrow">SELL YOUR DEVICE IN TORONTO</div>
+              <div className="rr-eyebrow">SELL YOUR DEVICE IN London, Ontario</div>
               <h3>Looking to sell your used electronics for cash?</h3>
               <p>
-                Road2Resell buys used electronics for cash in Toronto and across the Greater Toronto Area. Start here if you want to <Link to="/phones">sell a smartphone</Link> or <Link to="/iphone">sell an iPhone</Link>, <Link to="/laptops">sell a laptop</Link> or <Link to="/macbook">sell a MacBook</Link>, <Link to="/tablets">sell a tablet</Link> or <Link to="/ipad">sell an iPad</Link>, or <Link to="/gaming-consoles">sell a PlayStation or Xbox</Link>. We also review <Link to="/cameras">used cameras</Link>, <Link to="/camera-lenses">camera lenses</Link>, <Link to="/gaming-pc">gaming PCs</Link>, <Link to="/drones">DJI drones</Link>, <Link to="/smart-watches">Apple Watches</Link>, <Link to="/headphones">AirPods Max and eligible headphones</Link>, <Link to="/vr-headsets">VR headsets</Link>, <Link to="/ai-glasses">AI glasses</Link> and <Link to="/speakers">speakers</Link>.
+                Road2Resell buys used electronics for cash in London, Ontario and across the London area. Start here if you want to <Link to="/phones">sell a smartphone</Link> or <Link to="/iphone">sell an iPhone</Link>, <Link to="/laptops">sell a laptop</Link> or <Link to="/macbook">sell a MacBook</Link>, <Link to="/tablets">sell a tablet</Link> or <Link to="/ipad">sell an iPad</Link>, or <Link to="/gaming-consoles">sell a PlayStation or Xbox</Link>. We also review <Link to="/cameras">used cameras</Link>, <Link to="/camera-lenses">camera lenses</Link>, <Link to="/gaming-pc">gaming PCs</Link>, <Link to="/drones">DJI drones</Link>, <Link to="/smart-watches">Apple Watches</Link>, <Link to="/headphones">AirPods Max and eligible headphones</Link>, <Link to="/vr-headsets">VR headsets</Link>, <Link to="/ai-glasses">AI glasses</Link> and <Link to="/speakers">speakers</Link>.
               </p>
               <p>
-                Road2Resell provides free doorstep pickup throughout Toronto and the GTA, including Mississauga, Brampton, Vaughan, Markham, Richmond Hill, North York, Scarborough and Etobicoke. Once your device is assessed and the sale is agreed, we pay cash on the spot.
+                Road2Resell provides free doorstep pickup throughout London, Ontario, including Mississauga, Brampton, Vaughan, Markham, Richmond Hill, North York, Scarborough and Etobicoke. Once your device is assessed and the sale is agreed, we pay cash on the spot.
               </p>
             </div>
           </section>
@@ -233,7 +233,7 @@ const Index = () => {
             <div className="rr-feature-copy rr-reveal">
               <div className="rr-eyebrow rr-eyebrow-light">A MORE THOUGHTFUL UPGRADE</div>
               <h2>Make room for<br />what's <em>next.</em></h2>
-              <p>Sell your used electronics locally instead of letting them sit unused. Road2Resell comes to you anywhere in the GTA, collects your device and pays cash on the spot.</p>
+              <p>Sell your used electronics locally instead of letting them sit unused. Road2Resell comes to you anywhere in the London area, collects your device and pays cash on the spot.</p>
               <button className="rr-light-link" onClick={() => scrollTo("how-it-works")}>
                 Discover how it works <ArrowUpRight size={17} />
               </button>
@@ -252,7 +252,7 @@ const Index = () => {
               {brandFilmOpen ? (
                 <iframe
                   src="https://www.youtube-nocookie.com/embed/JPQ2tL2R3GU?autoplay=1&rel=0"
-                  title="Sell Electronics in Toronto GTA — Road2Resell"
+                  title="Sell Electronics in London, Ontario — Road2Resell"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                   referrerPolicy="strict-origin-when-cross-origin"
                   allowFullScreen
@@ -276,7 +276,7 @@ const Index = () => {
             <div className="rr-offer-card">
               <span className="rr-offer-label">YOUR ROAD2RESELL OFFER</span>
               <strong>Get a free<br />cash quote</strong>
-              <small>Plus free doorstep pickup throughout the GTA and cash paid on the spot.</small>
+              <small>Plus free doorstep pickup throughout the London area and cash paid on the spot.</small>
               <button className="rr-cta" onClick={() => scrollTo("get-quote")}>
                 Compare your offer <ArrowUpRight size={17} />
               </button>
@@ -289,13 +289,13 @@ const Index = () => {
                 <div className="rr-eyebrow">THREE SIMPLE STEPS</div>
                 <h2>Easy does <em>it.</em></h2>
               </div>
-              <p>Sell your used electronics in Toronto and the GTA in three straightforward steps. We handle pickup at your doorstep and pay cash on the spot.</p>
+              <p>Sell your used electronics in London, Ontario in three straightforward steps. We handle pickup at your doorstep and pay cash on the spot.</p>
             </div>
             <div className="rr-process-grid">
               {[
                 { n: "01", title: "Tell us what you're selling", copy: "Choose your device and tell us its model and condition." },
                 { n: "02", title: "Get your cash quote", copy: "Our team reviews your device details and gives you a cash offer." },
-                { n: "03", title: "We come to you. You get cash.", copy: "We pick up your device at your doorstep anywhere in the GTA and pay cash on the spot." }
+                { n: "03", title: "We come to you. You get cash.", copy: "We pick up your device at your doorstep anywhere in the London area and pay cash on the spot." }
               ].map((step) => (
                 <div className="rr-process-card rr-reveal" key={step.n}>
                   <span>{step.n}</span>
@@ -311,7 +311,7 @@ const Index = () => {
             <div className="rr-benefits-head rr-reveal">
               <div className="rr-eyebrow rr-eyebrow-light">THE ROAD2RESELL DIFFERENCE</div>
               <h2>Good tech. Good people.<br /><em>Good experience.</em></h2>
-              <p>Free doorstep pickup throughout the GTA. Cash payment on the spot. No shipping, no store visit and no confusing process. Road2Resell does what it says.</p>
+              <p>Free doorstep pickup throughout the London area. Cash payment on the spot. No shipping, no store visit and no confusing process. Road2Resell does what it says.</p>
             </div>
             <div className="rr-benefit-list">
               {highlights.map(({ icon: Icon, title, copy }, i) => (
@@ -328,14 +328,14 @@ const Index = () => {
           <section id="locations" className="bg-[#f5f7f3] px-6 py-16 md:px-12 md:py-24">
             <div className="mx-auto grid max-w-[1180px] gap-10 md:grid-cols-[.8fr_1.2fr]">
               <div>
-                <div className="rr-eyebrow">TORONTO & GREATER TORONTO AREA</div>
-                <h2 className="mt-4 text-4xl font-semibold tracking-tight">Sell used electronics for cash across Toronto & the GTA.</h2>
-                <p className="mt-5 text-sm leading-7 text-[#68766c]">Want to sell used electronics in Toronto, Mississauga, Brampton or elsewhere in the GTA? Road2Resell provides free doorstep pickup throughout the GTA. We come to you, collect your device and pay cash on the spot when we collect your device and complete the sale.</p>
+                <div className="rr-eyebrow">London, Ontario & London area</div>
+                <h2 className="mt-4 text-4xl font-semibold tracking-tight">Sell used electronics for cash across London, Ontario & the London area.</h2>
+                <p className="mt-5 text-sm leading-7 text-[#68766c]">Want to sell used electronics in London, Ontario, Mississauga, Brampton or elsewhere in the London area? Road2Resell provides free doorstep pickup throughout the London area. We come to you, collect your device and pay cash on the spot when we collect your device and complete the sale.</p>
                 <a href="#get-quote" className="mt-6 inline-flex rounded-full bg-[#214b35] px-6 py-3 text-sm font-semibold text-white">Check service availability</a>
               </div>
               <div>
                 <h3 className="text-xl font-semibold">Service areas</h3>
-                <p className="mt-3 text-sm leading-7 text-[#758078]">Toronto, North York, Scarborough, Etobicoke, Mississauga, Brampton, Vaughan, Markham, Richmond Hill, Pickering and communities throughout the Greater Toronto Area. Free doorstep pickup throughout the GTA.</p>
+                <p className="mt-3 text-sm leading-7 text-[#758078]">London, Ontario, North York, Scarborough, Etobicoke, Mississauga, Brampton, Vaughan, Markham, Richmond Hill, Pickering and communities throughout the London area. Free doorstep pickup throughout the London area.</p>
                 <h3 className="mt-8 text-xl font-semibold">Frequently asked questions</h3>
                 <div className="mt-4 divide-y divide-[#dfe7de] border-y border-[#dfe7de]">
                   <details className="py-4">
@@ -351,8 +351,8 @@ const Index = () => {
                     <p className="mt-3 text-sm leading-7 text-[#758078]">Yes, we offer higher price than any other site or store.</p>
                   </details>
                   <details className="py-4">
-                    <summary className="cursor-pointer text-sm font-semibold">Is pickup available everywhere in the GTA?</summary>
-                    <p className="mt-3 text-sm leading-7 text-[#758078]">Yes. Road2Resell provides free doorstep pickup throughout the GTA. Tell us your location when requesting a quote and our team will arrange the pickup with you.</p>
+                    <summary className="cursor-pointer text-sm font-semibold">Is pickup available everywhere in the London area?</summary>
+                    <p className="mt-3 text-sm leading-7 text-[#758078]">Yes. Road2Resell provides free doorstep pickup throughout the London area. Tell us your location when requesting a quote and our team will arrange the pickup with you.</p>
                   </details>
                   <details className="py-4">
                     <summary className="cursor-pointer text-sm font-semibold">When will I be paid?</summary>
@@ -391,7 +391,7 @@ const Index = () => {
               <img src="/logo2.png" alt="" />
               <span className="rr-wordmark"><b>Road2</b><strong>Resell</strong></span>
             </Link>
-            <p>Sell used electronics for cash in Toronto & the GTA. Free doorstep pickup. Cash on the spot.</p>
+            <p>Sell used electronics for cash in London, Ontario & the London area. Free doorstep pickup. Cash on the spot.</p>
             <div className="rr-footer-links">
               <Link to="/accepted-devices">Accepted devices</Link>
               <Link to="/shop">Shop</Link>
@@ -402,7 +402,7 @@ const Index = () => {
           </div>
           <div className="rr-footer-bottom">
             <span>© {new Date().getFullYear()} Road2Resell. All rights reserved.</span>
-            <span>Serving Toronto & the Greater Toronto Area</span>
+            <span>Serving London, Ontario & the London area</span>
             <a href="/sitemap.xml">Sitemap <ArrowUpRight size={12} /></a>
           </div>
         </footer>

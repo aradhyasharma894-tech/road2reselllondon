@@ -18,7 +18,7 @@ const faqs = [
   ["Which phones do you buy?", "We consider Samsung Galaxy, Google Pixel, Motorola and other major smartphone brands. Share the exact model and condition so our team can review it."],
   ["Can I sell a phone with scratches or a cracked screen?", "You can submit details for a phone with cosmetic wear or screen damage. Describe the condition accurately; it may affect the offer."],
   ["What information should I provide?", "The brand, exact model, storage capacity, condition, battery health where available, and whether the phone is unlocked or account-locked."],
-  ["Do you offer pickup?", "Yes. We provide free doorstep pickup throughout the GTA. Tell us your address when requesting a quote and we will arrange a convenient collection."],
+  ["Do you offer pickup?", "Yes. We provide free doorstep pickup throughout the London area. Tell us your address when requesting a quote and we will arrange a convenient collection."],
   ["When do I receive payment?", "After the device is collected and inspected, payment is made using the method agreed for the transaction."],
 ];
 
@@ -42,9 +42,9 @@ const Phones = () => {
   return (
     <>
       <Helmet>
-        <title>Sell Smartphones for Cash in Toronto & GTA | Road2Resell</title>
-        <meta name="description" content="Sell your used Samsung Galaxy, Google Pixel or other smartphone for cash in Toronto and the GTA. Get a free quote, free doorstep pickup throughout the GTA and cash paid on the spot at collection." />
-        <meta name="keywords" content="sell smartphones Toronto, sell Samsung Toronto, sell Google Pixel Toronto, sell phone for cash Toronto, smartphone buyer GTA" />
+        <title>Sell Smartphones for Cash in London, Ontario | Road2Resell</title>
+        <meta name="description" content="Sell your used Samsung Galaxy, Google Pixel or other smartphone for cash in London, Ontario. Get a free quote, free doorstep pickup throughout the London area and cash paid on the spot at collection." />
+        <meta name="keywords" content="sell smartphones London, Ontario, sell Samsung London, Ontario, sell Google Pixel London, Ontario, sell phone for cash London, Ontario, smartphone buyer London area" />
         <link rel="canonical" href="https://road2resell.ca/phones" />
         <meta property="og:title" content="Sell Your Phone for Cash | Road2Resell" />
         <meta property="og:description" content="Choose your phone, tell us its condition and request a quote from Road2Resell." />
@@ -84,13 +84,13 @@ const Phones = () => {
           <div className="mx-auto grid max-w-[1440px] items-center gap-8 px-6 pb-16 pt-14 md:grid-cols-[0.92fr_1.08fr] md:px-12 md:pb-24 md:pt-20 lg:px-20">
             <div className="relative z-10 max-w-2xl">
               <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-[#d8e2d8] bg-white/80 px-4 py-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#315c43]">
-                <span className="h-2 w-2 rounded-full bg-[#315c43]" /> Phone trade-in · Toronto & GTA
+                <span className="h-2 w-2 rounded-full bg-[#315c43]" /> Phone trade-in · London, Ontario
               </div>
               <h1 className="text-[clamp(3.4rem,7vw,6.8rem)] font-semibold leading-[0.92] tracking-[-0.075em] text-[#17211b]">
-                Sell smartphones<br /><span className="text-[#315c43]">in Toronto & GTA.</span>
+                Sell smartphones<br /><span className="text-[#315c43]">in London, Ontario.</span>
               </h1>
               <p className="mt-8 max-w-xl text-lg leading-8 text-[#657168] md:text-xl">
-                Sell your used phone for cash in Toronto or anywhere across the GTA. Road2Resell buys Samsung Galaxy phones, Google Pixel and more. Get a free quote, free doorstep pickup throughout the GTA and cash on the spot when we collect your phone.
+                Sell your used phone for cash in London, Ontario or anywhere across the London area. Road2Resell buys Samsung Galaxy phones, Google Pixel and more. Get a free quote, free doorstep pickup throughout the London area and cash on the spot when we collect your phone.
               </p>
               <div className="mt-9 flex flex-wrap items-center gap-4">
                 <a href="#choose-phone" className="inline-flex min-h-14 items-center gap-3 rounded-full bg-[#214b35] px-7 text-sm font-semibold text-white transition hover:bg-[#173b29]">Choose your phone <ArrowRight size={17} /></a>
@@ -98,7 +98,7 @@ const Phones = () => {
               </div>
               <div className="mt-14 flex flex-wrap gap-x-8 gap-y-3 border-t border-[#dce3dc] pt-6 text-xs font-medium text-[#69756d]">
                 <span className="flex items-center gap-2"><ShieldCheck size={16} /> No-obligation quote</span>
-                <span className="flex items-center gap-2"><Truck size={16} /> Free doorstep pickup throughout the GTA</span>
+                <span className="flex items-center gap-2"><Truck size={16} /> Free doorstep pickup throughout the London area</span>
                 <span className="flex items-center gap-2"><Wallet size={16} /> Cash paid on the spot</span>
               </div>
             </div>
@@ -149,7 +149,7 @@ const Phones = () => {
         <section className="px-6 py-20 md:px-12 md:py-28 lg:px-20"><div className="mx-auto grid max-w-[1200px] gap-12 md:grid-cols-[0.7fr_1.3fr]"><div><p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#52745c]">Good to know</p><h2 className="mt-4 text-4xl font-semibold tracking-[-0.055em] md:text-5xl">Questions, answered.</h2></div><div className="divide-y divide-[#e5e9e3] border-y border-[#e5e9e3]">{faqs.map(([q, a], index) => <div key={q}><button type="button" onClick={() => setOpenFaq(openFaq === index ? null : index)} className="flex min-h-16 w-full items-center justify-between gap-6 py-5 text-left text-base font-semibold"><span>{q}</span><ChevronDown size={18} className={`shrink-0 text-[#52745c] transition-transform ${openFaq === index ? "rotate-180" : ""}`} /></button>{openFaq === index && <p className="max-w-2xl pb-6 pr-8 text-sm leading-7 text-[#778179]">{a}</p>}</div>)}</div></div></section>
 
         <section className="bg-[#f5f7f3] px-6 py-16 text-center md:py-20"><p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#52745c]">Ready when you are</p><h2 className="mx-auto mt-4 max-w-3xl text-4xl font-semibold tracking-[-0.055em] md:text-5xl">Make your next move a little easier.</h2><a href="#choose-phone" className="mt-8 inline-flex min-h-14 items-center gap-3 rounded-full bg-[#214b35] px-8 text-sm font-semibold text-white transition hover:bg-[#173b29]">Choose your phone <ArrowRight size={17} /></a></section>
-        <LocalSEOSection device="phones" intro={"Road2Resell helps customers request quotes for used Samsung, Google Pixel and other smartphones in Toronto and the GTA. Share the exact model, storage, battery health and any damage so the team can review the device."} whatWeReview={["Exact model and storage capacity", "Screen, back glass and frame condition", "Battery health, charging and buttons", "Account lock, network status and repair history"]} faqs={[["Can I sell a smartphone with a cracked screen?", "You can submit a request for a phone with a cracked screen or back glass. Describe the damage and whether touch, cameras and charging still work."], ["Do you buy older smartphone models?", "Submit the model you have, including older iPhone generations. The team will review its condition and current demand."], ["Should I remove Find My iPhone?", "Before handover, back up your data, sign out of your Apple Account and remove activation locks using Apple's instructions. Never share your password."], ["Can I sell a Samsung Galaxy or Google Pixel?", "Yes. The page includes supported Samsung Galaxy, Google Pixel and other smartphone quote requests."]]} />
+        <LocalSEOSection device="phones" intro={"Road2Resell helps customers request quotes for used Samsung, Google Pixel and other smartphones in London, Ontario. Share the exact model, storage, battery health and any damage so the team can review the device."} whatWeReview={["Exact model and storage capacity", "Screen, back glass and frame condition", "Battery health, charging and buttons", "Account lock, network status and repair history"]} faqs={[["Can I sell a smartphone with a cracked screen?", "You can submit a request for a phone with a cracked screen or back glass. Describe the damage and whether touch, cameras and charging still work."], ["Do you buy older smartphone models?", "Submit the model you have, including older iPhone generations. The team will review its condition and current demand."], ["Should I remove Find My iPhone?", "Before handover, back up your data, sign out of your Apple Account and remove activation locks using Apple's instructions. Never share your password."], ["Can I sell a Samsung Galaxy or Google Pixel?", "Yes. The page includes supported Samsung Galaxy, Google Pixel and other smartphone quote requests."]]} />
       <Footer />
       </div>
     </>

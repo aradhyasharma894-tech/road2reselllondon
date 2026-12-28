@@ -15,19 +15,19 @@ export const HeroSection = () => {
               {/* SEO OPTIMIZED H1 */}
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight">
                 Sell Electronics for Cash in{" "}
-                <span className="text-green-600">Toronto & GTA</span> –{" "}
+                <span className="text-green-600">London, Ontario</span> –{" "}
                 <span className="text-green-600">We Come To You</span>
               </h1>
 
               {/* SEO OPTIMIZED PARAGRAPH */}
               <p className="text-lg lg:text-xl text-muted-foreground max-w-2xl leading-relaxed">
-                Toronto’s{" "}
+                London, Ontario’s{" "}
                 <span className="text-green-600 font-semibold">
                   trusted electronics buyer
                 </span>{" "}
                 for phones, laptops, MacBooks, gaming consoles, cameras,
                 tablets, drones, smartwatches, headphones, and more. Get top
-                cash offers, free doorstep pickup across the GTA, and instant
+                cash offers, free doorstep pickup across the London area, and instant
                 payment with no store visits required.
               </p>
             </div>
@@ -62,11 +62,11 @@ export const HeroSection = () => {
             {/* Trust + Supporting SEO H2 */}
             <div className="pt-6 border-t border-border/40 space-y-2">
               <h2 className="text-xl md:text-2xl font-semibold text-green-600">
-                Electronics Pickup Across Toronto & GTA – Safe, Secure & Fast
+                Electronics Pickup Across London, Ontario – Safe, Secure & Fast
               </h2>
 
               <p className="text-muted-foreground">
-                Serving Toronto, Brampton, Mississauga, North York,
+                Serving London, Ontario, Brampton, Mississauga, North York,
                 Scarborough, Etobicoke, Vaughan, Markham, Richmond Hill, and
                 Pickering with fast electronics pickup and instant cash
                 payments.
@@ -80,7 +80,7 @@ export const HeroSection = () => {
               <img
                 src={heroImage}
                 loading="lazy"
-                alt="Sell iPhones, laptops, tablets, cameras and gaming consoles in Toronto GTA for instant cash"
+                alt="Sell iPhones, laptops, tablets, cameras and gaming consoles in London, Ontario for instant cash"
                 className="w-full h-full object-cover"
               />
             </div>

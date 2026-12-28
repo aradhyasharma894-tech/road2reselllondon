@@ -1,8 +1,8 @@
 # Road2Resell — Milestone 19: Conversion-first homepage
 
 ## What changed
-- Reframed the homepage around selling used electronics for cash in Toronto and throughout the GTA.
-- Made the real service promise prominent: free doorstep pickup throughout the GTA and cash payment on the spot.
+- Reframed the homepage around selling used electronics for cash in London, Ontario and throughout the London area.
+- Made the real service promise prominent: free doorstep pickup throughout the London area and cash payment on the spot.
 - Replaced conditional pickup/payment language in the homepage process, benefits, locations and FAQs.
 - Added a persistent Get a Free Cash Quote button while scrolling, including on mobile.
 - Reduced category-card image size and switched category images to compact contained thumbnails for a cleaner grid.

@@ -1,9 +1,9 @@
 # Milestone 17 — Homepage Sell-Intent SEO + AirPods Max Eligibility
 
 ## Homepage conversion and SEO copy
-- Reframed the homepage as a buyer / trade-in destination, with a direct H1: “Sell your used electronics for cash in Toronto & the GTA.”
+- Reframed the homepage as a buyer / trade-in destination, with a direct H1: “Sell your used electronics for cash in London, Ontario & the London area.”
 - Updated hero copy and CTAs to invite visitors to sell devices to Road2Resell and request a no-obligation cash offer.
-- Added natural local-intent copy for Toronto and GTA locations, device types and crawlable internal links to category pages.
+- Added natural local-intent copy for London, Ontario and London area locations, device types and crawlable internal links to category pages.
 - Rewrote section headings and local FAQs around selling used electronics, getting a quote, pickup availability and payment after agreement.
 - Updated homepage title, description and Open Graph copy.
 - Avoided unsupported “#1”, “top-rated” and “always beats every store” claims. These require independent evidence and should not be published as facts without it.

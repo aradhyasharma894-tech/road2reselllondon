@@ -4,7 +4,7 @@ This milestone restores the approved two-column homepage hero composition shown 
 
 ## Homepage hero
 - Desktop: headline, explanatory paragraph, cash offer CTA, call CTA, device-navigation link and trust indicators on the left; the existing $300 vs $450 comparison artwork on the right.
-- The headline and paragraph use the approved sell-electronics-for-cash Toronto/GTA messaging.
+- The headline and paragraph use the approved sell-electronics-for-cash London, Ontario/London area messaging.
 - Mobile: content stacks vertically with the offer artwork directly below the hero copy, keeping all CTAs accessible.
 - The existing device categories, early quote form, handover animation and supporting homepage content remain in place and in their established order.
 

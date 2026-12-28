@@ -42,8 +42,8 @@ const Cameras = () => {
   return (
     <>
       <Helmet>
-        <title>Sell Cameras in Toronto & GTA | DSLR and Mirrorless | Road2Resell</title>
-        <meta name="description" content="Sell your used DSLR, mirrorless or action camera for cash in Toronto and the GTA. Get a free quote, free doorstep pickup throughout the GTA and cash paid on the spot at collection." />
+        <title>Sell Cameras in London, Ontario | DSLR and Mirrorless | Road2Resell</title>
+        <meta name="description" content="Sell your used DSLR, mirrorless or action camera for cash in London, Ontario. Get a free quote, free doorstep pickup throughout the London area and cash paid on the spot at collection." />
         <meta name="keywords" content="sell camera, sell DSLR, sell mirrorless camera, sell camera lens, Sony camera buyer, Canon camera buyer" />
         <link rel="canonical" href="https://road2resell.ca/cameras" />
         <meta property="og:title" content="Sell Cameras & Lenses | Road2Resell" />
@@ -177,7 +177,7 @@ const Cameras = () => {
               </div>
 
               <h1 className="text-5xl font-semibold leading-[1.04] tracking-[-0.055em] sm:text-6xl lg:text-7xl">
-                Sell cameras in Toronto<br /><span className="text-[#3f7650]">& the GTA.</span>
+                Sell cameras in London, Ontario<br /><span className="text-[#3f7650]">& the London area.</span>
               </h1>
 
               <p className="mt-7 max-w-lg text-base leading-7 text-[#66716a] md:text-lg">
